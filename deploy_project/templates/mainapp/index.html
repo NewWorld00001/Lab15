@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа 15</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 700px; margin: 60px auto; padding: 0 20px; }
+        h1 { font-size: 22px; margin-bottom: 30px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { text-align: left; padding: 10px 14px; border: 1px solid #ddd; font-size: 15px; }
+        th { background: #f0f0f0; width: 40%; }
+        .yes { color: green; font-weight: bold; }
+        .no { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Проект запущен</h1>
+    <table>
+        <tr>
+            <th>DEBUG</th>
+            <td class="{% if debug %}no{% else %}yes{% endif %}">{{ debug }}</td>
+        </tr>
+        <tr>
+            <th>ALLOWED_HOSTS</th>
+            <td>{{ allowed_hosts }}</td>
+        </tr>
+        <tr>
+            <th>STATIC_ROOT</th>
+            <td>{{ static_root }}</td>
+        </tr>
+        <tr>
+            <th>.env загружен</th>
+            <td class="yes">Да</td>
+        </tr>
+    </table>
+</body>
+</html>
